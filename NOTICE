@@ -1,0 +1,11 @@
+Licensing Overview
+
+- Code under the repository root (outside of `Python-Programs/`) is licensed under the MIT License (c) 2025 Srijal.
+- All code inside `Python-Programs/` remains under GPL-3.0 as provided by the original author.
+
+Notes
+
+- Do not mix GPL-3.0 code into MIT-only files without making the combined work GPL-compatible.
+- If you distribute, keep this NOTICE and the corresponding LICENSE files intact.
+
+
